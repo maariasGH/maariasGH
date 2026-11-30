@@ -42,7 +42,7 @@ Java Android Room Flask MySQL
 
 ⚖️ SGPA
 
-Sistema de Gestión de Audiencias para las provincias de Santa Fe y Rosario (proyecto en desarrollo).
+Sistema de Gestión de Audiencias para las provincias de Santa Fe y Rosario.
 
 JavaScript
 
@@ -60,4 +60,4 @@ TypeScript React Next.js
 
 📧 ariasmariano100@gmail.com
 
-<p align="center"> <i>"Resolución de problemas, trabajo en equipo y aprendizaje autónomo."</i> ✨ </p>
+<p align="center"> <i>"Resolución de problemas, trabajo en equipo y aprendizaje autónomo."</i> </p>
