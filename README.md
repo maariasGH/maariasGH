@@ -59,8 +59,6 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
 
 ## 🚀 Proyectos destacados
 
----
-
 ### ⚖️ [SGPA](https://github.com/maariasGH/sgpa)
 **Sistema de Gestión y Publicación de Audiencias** del Poder Judicial de Santa Fe. Unifica los distritos de Santa Fe y Rosario en una sola plataforma web para programar, publicar y controlar audiencias. Proyecto académico en equipo (Práctica Profesionalizante 2, IES N° 9233).
 
