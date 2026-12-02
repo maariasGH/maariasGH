@@ -57,6 +57,20 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
 
 ---
 
+### ⚖️ [SGPA](https://github.com/maariasGH/sgpa)
+**Sistema de Gestión y Publicación de Audiencias** del Poder Judicial de Santa Fe. Unifica los distritos de Santa Fe y Rosario en una sola plataforma web para programar, publicar y controlar audiencias. Proyecto académico en equipo (Práctica Profesionalizante 2, IES N° 9233).
+
+- **Arquitectura de microservicios:** front-end en React, API Gateway como único punto de entrada y 6 microservicios sobre PostgreSQL (un schema por servicio), orquestados con Docker Compose.
+- **Reglas de negocio:** control de superposición de sala, juez y fiscal con transacciones y *advisory locks*, estados de audiencia y acceso restringido por distrito.
+- **Seguridad:** JWT, contraseñas con bcrypt, rate limit, helmet y videos de grabaciones con URL firmada (HMAC-SHA256) que vence a los 15 minutos.
+- **Resiliencia:** circuit breaker (opossum), timeouts, caché de respaldo y cola de auditoría persistente.
+- **Para la gestión:** registro de auditoría con el antes y el después de cada cambio, estadísticas por sala, juez y estado, y exportación a Excel.
+- **Calidad:** tests con Jest y `node --test`, Testing Library y ESLint.
+
+`Node.js` `Express` `React` `Vite` `PostgreSQL` `Sequelize` `Docker Compose` `JWT` `Jest`
+
+---
+
 ## 🚀 Proyectos destacados
 
 ### 🏛️ [Sistema RDAM](https://github.com/maariasGH/Sistema-RDAM-Completo---Back-Front-Pasarela)
@@ -72,20 +86,6 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
 Aplicación Android desarrollada en **Java** con **Room Database** y sincronización online/offline. Este repositorio contiene el backend, en **Python (Flask)** con **MySQL**.
 
 `Java` `Android` `Room` `Flask` `MySQL`
-
----
-
-### ⚖️ [SGPA](https://github.com/maariasGH/sgpa)
-**Sistema de Gestión y Publicación de Audiencias** del Poder Judicial de Santa Fe. Unifica los distritos de Santa Fe y Rosario en una sola plataforma web para programar, publicar y controlar audiencias. Proyecto académico en equipo (Práctica Profesionalizante 2, IES N° 9233).
-
-- **Arquitectura de microservicios:** front-end en React, API Gateway como único punto de entrada y 6 microservicios sobre PostgreSQL (un schema por servicio), orquestados con Docker Compose.
-- **Reglas de negocio:** control de superposición de sala, juez y fiscal con transacciones y *advisory locks*, estados de audiencia y acceso restringido por distrito.
-- **Seguridad:** JWT, contraseñas con bcrypt, rate limit, helmet y videos de grabaciones con URL firmada (HMAC-SHA256) que vence a los 15 minutos.
-- **Resiliencia:** circuit breaker (opossum), timeouts, caché de respaldo y cola de auditoría persistente.
-- **Para la gestión:** registro de auditoría con el antes y el después de cada cambio, estadísticas por sala, juez y estado, y exportación a Excel.
-- **Calidad:** tests con Jest y `node --test`, Testing Library y ESLint.
-
-`Node.js` `Express` `React` `Vite` `PostgreSQL` `Sequelize` `Docker Compose` `JWT` `Jest`
 
 ---
 
