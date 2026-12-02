@@ -55,7 +55,7 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,androidstudio,nodejs,jest&theme=dark" alt="Herramientas" />
 </p>
 
-
+---
 
 ## 🚀 Proyectos destacados
 
