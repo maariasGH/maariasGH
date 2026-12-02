@@ -55,6 +55,10 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,androidstudio,nodejs,jest&theme=dark" alt="Herramientas" />
 </p>
 
+
+
+## 🚀 Proyectos destacados
+
 ---
 
 ### ⚖️ [SGPA](https://github.com/maariasGH/sgpa)
@@ -70,8 +74,6 @@ Soy desarrollador de software apasionado por el **backend** y el **desarrollo fu
 `Node.js` `Express` `React` `Vite` `PostgreSQL` `Sequelize` `Docker Compose` `JWT` `Jest`
 
 ---
-
-## 🚀 Proyectos destacados
 
 ### 🏛️ [Sistema RDAM](https://github.com/maariasGH/Sistema-RDAM-Completo---Back-Front-Pasarela)
 **Sistema de Gestión de Trámites de Deudores Alimentarios.**
